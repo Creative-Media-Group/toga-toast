@@ -1,7 +1,7 @@
 [project]
 name = "toga-toast"
 version = "0.4.0"
-description = ""
+description = "Just a library for using toga toast widget on android."
 authors = [
     { name = "tct123", email = "42028373+tct123@users.noreply.github.com" },
 ]
